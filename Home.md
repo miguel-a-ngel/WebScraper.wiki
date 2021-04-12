@@ -8,7 +8,7 @@ Los archivos que contiene este proyecto son:
 
 - **src/Web_scraper.py**: Código que se encarga de extraer la información.
 
-- **solucion.pdf** : Archivo con las respuestas a las distintas cuestiones planteadas en la práctica.
+- **Documentacion/Documentacion-Práctica1.pdff** : Archivo con las respuestas a las distintas cuestiones planteadas en la práctica.
 
 - **statistics_players.csv**: Archivo de ejemplo del dataset
 
