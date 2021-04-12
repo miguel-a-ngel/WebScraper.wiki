@@ -10,3 +10,5 @@ Los archivos que contiene este proyecto son:
 
 - **solucion.pdf** : Archivo con las respuestas a las distintas cuestiones planteadas en la práctica.
 
+- **statistics_players.csv**: Archivo de ejemplo del dataset
+
